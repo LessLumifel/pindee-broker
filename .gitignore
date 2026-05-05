@@ -19,6 +19,9 @@
 
 # production
 /build
+/storage/
+/prisma/*.db
+/prisma/*.db-journal
 
 # misc
 .DS_Store
